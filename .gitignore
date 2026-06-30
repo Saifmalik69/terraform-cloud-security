@@ -1,0 +1,29 @@
+# Terraform state files - NEVER commit these (contain sensitive resource IDs)
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+.terraform/
+.terraform.lock.hcl
+
+# Variable files that might contain secrets
+*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Exclude tfvars with actual secrets (keep the example one)
+# terraform.tfvars  ← we DO commit this one (no secrets)
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
